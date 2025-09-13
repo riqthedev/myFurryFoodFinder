@@ -25,6 +25,7 @@ type BreedSelectScreenNavigationProp = NativeStackNavigationProp<RootStackParamL
 
 const { width } = Dimensions.get('window');
 
+
 // Sample breed data - matches the mockup exactly
 const BREEDS = [
   'Akita',
@@ -138,6 +139,9 @@ export const BreedSelectScreen: React.FC = () => {
         contentContainerStyle={styles.scrollContent}
         showsVerticalScrollIndicator={false}
         onScrollBeginDrag={() => resetIdleTimer()}
+        keyboardShouldPersistTaps="handled"
+        scrollEventThrottle={16}
+        bounces={true}
       >
         {/* Header */}
         <View style={styles.header}>
@@ -222,7 +226,6 @@ const styles = StyleSheet.create({
     backgroundColor: tokens.colors.background,
   },
   scrollContent: {
-    flexGrow: 1,
     paddingHorizontal: tokens.spacing.xl,
     paddingVertical: tokens.spacing.xl,
   },
@@ -269,7 +272,6 @@ const styles = StyleSheet.create({
     color: tokens.colors.textSecondary,
   },
   breedContainer: {
-    flex: 1,
     marginBottom: tokens.spacing.xl,
   },
   breedGrid: {
