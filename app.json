@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "My Furry Friend Food Finder",
+    "slug": "my-furry-friend-food-finder",
+    "version": "1.0.0",
+    "sdkVersion": "54.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.myfurryfriend.foodfinder"
+    },
+    "android": {
+      "package": "com.myfurryfriend.foodfinder",
+      "softwareKeyboardLayoutMode": "pan"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}

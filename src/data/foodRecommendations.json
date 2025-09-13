@@ -1,0 +1,82 @@
+[
+  {
+    "id": "puppy-large-breed",
+    "name": "Purina Pro Plan Puppy - Large Breed",
+    "lifeStage": "Birth to 12 Months",
+    "breeds": ["Labrador Retriever", "German Shepherd", "Great Dane", "Bernese Mountain Dog"],
+    "description": "Supports large breed puppy development with optimal protein and calcium ratios.",
+    "image": "/assets/food-placeholders/purina-pro.jpg",
+    "price": "$49.99",
+    "size": "30 lb bag"
+  },
+  {
+    "id": "puppy-small-breed",
+    "name": "Royal Canin Puppy - Small Breed",
+    "lifeStage": "Birth to 12 Months",
+    "breeds": ["Beagle", "Yorkshire Terrier", "Chihuahua", "Pomeranian"],
+    "description": "Specially formulated for small breed puppies with easy-to-chew kibble.",
+    "image": "/assets/food-placeholders/royal-canin.jpg",
+    "price": "$39.99",
+    "size": "15 lb bag"
+  },
+  {
+    "id": "adult-large-breed",
+    "name": "Blue Buffalo Adult - Large Breed",
+    "lifeStage": "12 Months to 7 Years",
+    "breeds": ["Labrador Retriever", "German Shepherd", "Golden Retriever", "Rottweiler"],
+    "description": "Tailored nutrition for large adult dogs with joint support.",
+    "image": "/assets/food-placeholders/blue-buffalo.jpg",
+    "price": "$54.99",
+    "size": "30 lb bag"
+  },
+  {
+    "id": "adult-small-breed",
+    "name": "Hill's Science Diet Adult - Small Breed",
+    "lifeStage": "12 Months to 7 Years",
+    "breeds": ["Beagle", "Yorkshire Terrier", "Shih Tzu", "Cavalier King Charles Spaniel"],
+    "description": "Complete nutrition for small adult dogs with dental health benefits.",
+    "image": "/assets/food-placeholders/hills-science.jpg",
+    "price": "$44.99",
+    "size": "15 lb bag"
+  },
+  {
+    "id": "senior-large-breed",
+    "name": "Nutro Senior - Large Breed",
+    "lifeStage": "7 Years and Up",
+    "breeds": ["Labrador Retriever", "German Shepherd", "Golden Retriever", "Great Dane"],
+    "description": "Senior formula with glucosamine and chondroitin for joint health.",
+    "image": "/assets/food-placeholders/nutro-senior.jpg",
+    "price": "$59.99",
+    "size": "30 lb bag"
+  },
+  {
+    "id": "senior-small-breed",
+    "name": "Wellness Senior - Small Breed",
+    "lifeStage": "7 Years and Up",
+    "breeds": ["Beagle", "Yorkshire Terrier", "Shih Tzu", "Pomeranian"],
+    "description": "Gentle nutrition for senior small dogs with enhanced digestibility.",
+    "image": "/assets/food-placeholders/wellness-senior.jpg",
+    "price": "$49.99",
+    "size": "15 lb bag"
+  },
+  {
+    "id": "active-breed",
+    "name": "Taste of the Wild High Prairie",
+    "lifeStage": "12 Months to 7 Years",
+    "breeds": ["Border Collie", "Australian Shepherd", "Siberian Husky"],
+    "description": "High-protein formula for active and working dogs.",
+    "image": "/assets/food-placeholders/taste-wild.jpg",
+    "price": "$49.99",
+    "size": "28 lb bag"
+  },
+  {
+    "id": "brachycephalic",
+    "name": "Royal Canin Adult - Brachycephalic",
+    "lifeStage": "12 Months to 7 Years",
+    "breeds": ["Bulldog", "French Bulldog", "Boxer"],
+    "description": "Specialized kibble shape for flat-faced breeds.",
+    "image": "/assets/food-placeholders/royal-brachy.jpg",
+    "price": "$64.99",
+    "size": "25 lb bag"
+  }
+] 

@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gradient-to-br from-blue-50 to-indigo-100;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+      'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer components {
+  .kiosk-button {
+    @apply bg-primary-500 hover:bg-primary-600 text-white font-bold py-6 px-8 rounded-2xl text-2xl transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-lg hover:shadow-xl;
+    min-height: 80px;
+    min-width: 200px;
+  }
+  
+  .kiosk-card {
+    @apply bg-white rounded-3xl shadow-xl p-8 transition-all duration-300 hover:shadow-2xl transform hover:scale-105;
+    min-height: 300px;
+  }
+  
+  .kiosk-title {
+    @apply text-kiosk-2xl font-bold text-gray-800 mb-4;
+  }
+  
+  .kiosk-subtitle {
+    @apply text-kiosk-lg text-gray-600 mb-8;
+  }
+}
+
+@layer utilities {
+  .animation-delay-2000 {
+    animation-delay: 2s;
+  }
+  
+  .animation-delay-4000 {
+    animation-delay: 4s;
+  }
+} 
